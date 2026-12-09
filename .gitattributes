@@ -1,0 +1,5 @@
+# Unreal assets are binary editor files
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary

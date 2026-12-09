@@ -1,0 +1,32 @@
+# Unreal Engine generated files
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+Binaries/
+*.sln
+*.suo
+*.opensdf
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Visual Studio cache files
+.vs/
+*.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Machine-specific Unreal Editor preferences
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# Logs and crash output
+*.log
+CrashReportClient/
+
+# Plugin-generated output
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
